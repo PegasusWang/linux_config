@@ -38,8 +38,8 @@ split_vertical = "prefix+%"
 switch_tab = "prefix+1..9"
 
 # agent
-previous_agent = "alt+k"
-next_agent = "alt+j"
+previous_agent = "alt+["
+next_agent = "alt+]"
 focus_agent = "alt+1..9"
 
 [ui]
