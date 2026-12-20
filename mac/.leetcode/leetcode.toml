@@ -1,0 +1,14 @@
+[code]
+editor = "nvim"
+test = true
+lang = "python"
+
+[cookies]
+csrf = ""
+session = ""
+site = "leetcode.cn"
+
+[storage]
+code = "code"
+root = "~/.leetcode"
+scripts = "scripts"
