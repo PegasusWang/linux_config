@@ -148,6 +148,10 @@ alias download_youtube_proxy='yt-dlp --proxy 'socks5://127.0.0.1:1080' -f bestvi
 alias hide_desktop_icon='defaults write com.apple.finder CreateDesktop -bool false; killall Finder'
 alias show_desktop_icon='defaults write com.apple.finder CreateDesktop -bool true; killall Finder'
 
+# orca
+alias orcaadd='orca repo add --path . --json'
+
+
 # for php
 # export PATH="$(brew --prefix php70)/bin:$PATH"
 #export PATH="$(brew --prefix homebrew/php/php70)/bin:$PATH"
